@@ -1,0 +1,19 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>New claim</title>
+  <script src="https://code.jquery.com/jquery-1.12.4.min.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/claims.js"></script>
+</head>
+<body>
+  <h1>New claim</h1>
+  <form onsubmit="saveClaim({ customerId: +this.customerId.value, amount: +this.amount.value, reason: this.reason.value }); return false;">
+    <label>Customer id <input name="customerId"></label>
+    <label>Amount <input name="amount"></label>
+    <label>Reason <input name="reason"></label>
+    <button type="submit">Save</button>
+  </form>
+</body>
+</html>

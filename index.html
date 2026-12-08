@@ -1,0 +1,19 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>ClaimsDesk</title>
+  <script src="https://code.jquery.com/jquery-1.12.4.min.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/claims.js"></script>
+  <script src="js/reports.js"></script>
+</head>
+<body onload="loadClaims('Open'); loadAging(); loadHolidays();">
+  <h1>ClaimsDesk</h1>
+  <select onchange="loadClaims(this.value)"><option>Open</option><option>Approved</option><option>Rejected</option></select>
+  <table id="claims"><thead><tr><th>Claim</th><th>Amount</th><th>Status</th></tr></thead><tbody></tbody></table>
+  <p>Aging: <span id="aging"></span></p>
+  <p>Holidays: <span id="holidays"></span></p>
+  <a href="newclaim.html">New claim</a>
+</body>
+</html>

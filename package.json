@@ -1,0 +1,9 @@
+{
+  "name": "claimsdesk-ui",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ClaimsDesk front end (static HTML + jQuery 1.12)",
+  "dependencies": {
+    "jquery": "1.12.4"
+  }
+}

@@ -1,0 +1,16 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Claim</title>
+  <script src="https://code.jquery.com/jquery-1.12.4.min.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/claims.js"></script>
+</head>
+<body onload="loadClaim(new URLSearchParams(location.search).get('id'))">
+  <h1>Claim <span id="claimNo"></span></h1>
+  <p>Amount: <span id="amount"></span></p>
+  <p>Customer: <span id="customer"></span></p>
+  <a href="index.html">Back</a>
+</body>
+</html>
